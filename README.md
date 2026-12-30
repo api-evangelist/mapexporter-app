@@ -1,4 +1,4 @@
-# MapExporter Google Maps
+# MapExporter
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,25 +68,102 @@ MapExporter provides tools to extract public Google Maps business data, reviews,
 
 **Areas:** Company · Data Extraction · Google Maps · API · MCP
 
-## MapExporter Google Maps on APIs.io
+## MapExporter on APIs.io
 
-Everything profiled for MapExporter Google Maps is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mapexporter-app/](https://apis.io/providers/mapexporter-app/)** — or go straight to one of the APIs or properties below.
+Everything profiled for MapExporter is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mapexporter-app/](https://apis.io/providers/mapexporter-app/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [MapExporter Agentic Access](https://apis.io/agentic-access/mapexporter-app/mapexporter-app-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [MapExporter API Rules](https://apis.io/rules/mapexporter-app/mapexporter-app-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [MapExporter Domain Security](https://apis.io/security/mapexporter-app/mapexporter-app-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [MapExporter Plans Pricing](https://apis.io/plans/mapexporter-app/mapexporter-app-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://mapexporter.app/)
+- [Documentation](https://mapexporter.app/guides/)
+- [API reference](https://mapexporter.app/llms.txt)
+- [Pricing](https://mapexporter.app/pricing/)
+- [Terms of service](https://mapexporter.app/terms/)
+- [Privacy policy](https://mapexporter.app/privacy/)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/mapexporter-app/](https://apis.io/providers/mapexporter-app/).
+**Kin Score 27.0** — thin · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 55.4 |
+| Contract quality | 0.0 |
+| Contract governance | 65.5 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 48.5 |
+
+**Agent readiness 24.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mapexporter-app/](https://apis.io/providers/mapexporter-app/).
 
 ## How this profile is made
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for MapExporter Google Maps: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for MapExporter: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
